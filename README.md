@@ -31,8 +31,8 @@ Production-ready Amazon EKS cluster built using Terraform, following AWS best pr
 **[GitOps with Argo CD](https://github.com/elyas-syed/gitops-argocd-k8s-ci-cd)**  
 Demonstrates declarative GitOps workflows using Argo CD for Kubernetes application delivery and CI/CD best practices.
 
-**[Terraform KIND (Kubernetes in Docker) Cluster](https://github.com/elyas-syed/terraform-kind-k8s-cluster)**  
-Automated provisioning of local Kubernetes clusters using Kind and Terraform for development, testing, and reproducible environments.
+**[Grid Dodger – AI Arcade Game](https://github.com/elyas-syed/grid-dodger)**  
+An arcade game where Strands Decider 2B selects movement tools and Amazon Bedrock writes end-of-run recaps. Features Human, autonomous Decider, and Shadow copilot modes, a reusable tool-selection pattern, and local/AWS deployment guides.
 
 **[Terraform Interactive](https://github.com/elyas-syed/terraform-interactive)**  
 Hands-on Terraform learning and patterns repository exploring real-world Infrastructure as Code workflows and modular design.
