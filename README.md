@@ -34,8 +34,8 @@ Demonstrates declarative GitOps workflows using Argo CD for Kubernetes applicati
 **[Grid Dodger – AI Arcade Game](https://github.com/elyas-syed/grid-dodger)**  
 An arcade game where Strands Decider 2B selects movement tools and Amazon Bedrock writes end-of-run recaps. Features Human, autonomous Decider, and Shadow copilot modes, a reusable tool-selection pattern, and local/AWS deployment guides.
 
-**[Terraform Interactive](https://github.com/elyas-syed/terraform-interactive)**  
-Hands-on Terraform learning and patterns repository exploring real-world Infrastructure as Code workflows and modular design.
+**[EKS Karpenter PDB Lab](https://github.com/elyas-syed/eks-karpenter-pdb-lab)**  
+Hands-on EKS lab: why Pod Disruption Budgets stop Karpenter from consolidating nodes.
 
 ---
 
